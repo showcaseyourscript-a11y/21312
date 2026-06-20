@@ -1,0 +1,6 @@
+{
+  "name": "lucidwave",
+  "description": "Premium Roblox scripting and exploit development assistant with an advanced Luau code editor, simulator, and vulnerability analyzer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
